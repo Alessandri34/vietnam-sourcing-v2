@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sourcing Brief - Binh Duong</title>
+    <style>
+        :root {
+            --primary: #1e3a8a;
+            --secondary: #3b82f6;
+            --dark: #1f2937;
+            --light: #f3f4f6;
+            --accent: #f59e0b;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--dark);
+            background-color: #f9fafb;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: var(--primary);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            margin: 0.5rem 0 0;
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        h2 {
+            color: var(--primary);
+            border-bottom: 2px solid var(--secondary);
+            padding-bottom: 0.5rem;
+            margin-top: 2.5rem;
+        }
+
+        /* Table Styles */
+        .table-responsive {
+            overflow-x: auto;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            margin-bottom: 2rem;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            white-space: nowrap;
+        }
+
+        th,
+        td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        th {
+            background-color: var(--light);
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        tr:hover {
+            background-color: #f8fafc;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 4px 8px;
+            border-radius: 9999px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            background-color: var(--secondary);
+            color: white;
+        }
+
+        /* Timeline Styles */
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px 0;
+        }
+
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 4px;
+            background-color: var(--secondary);
+            top: 0;
+            bottom: 0;
+            left: 50px;
+            margin-left: -2px;
+            border-radius: 2px;
+        }
+
+        .timeline-item {
+            padding: 10px 40px 30px 80px;
+            position: relative;
+            background-color: inherit;
+            width: calc(100% - 80px);
+        }
+
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            right: auto;
+            background-color: white;
+            border: 4px solid var(--accent);
+            top: 15px;
+            left: 40px;
+            border-radius: 50%;
+            z-index: 1;
+        }
+
+        .timeline-content {
+            padding: 20px;
+            background-color: white;
+            position: relative;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+
+        .time-badge {
+            background: var(--primary);
+            color: white;
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        /* Checklist Styles */
+        .checklist-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            border-top: 4px solid var(--accent);
+        }
+
+        .card h4 {
+            margin-top: 0;
+            color: var(--primary);
+            font-size: 1.1rem;
+        }
+
+        .card p {
+            margin-bottom: 0;
+            font-style: italic;
+            color: #4b5563;
+        }
+
+        .card-number {
+            font-size: 2rem;
+            color: var(--light);
+            font-weight: bold;
+            position: absolute;
+            top: 10px;
+            right: 20px;
+            z-index: 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Executive Sourcing Brief</h1>
+        <p>Projet Cuir & Maroquinerie • Binh Duong (Dĩ An)</p>
+    </header>
+
+    <div class="container">
+        <!-- Section 1 : Le Projet KY Store -->
+        <h2>1. Le Projet Sourcing KY Store</h2>
+        <div class="checklist-grid" style="margin-bottom: 3rem;">
+            <div class="card" style="border-top-color: var(--primary);">
+                <h4 style="font-size: 1.3rem;">L'Entreprise & Nos Objectifs</h4>
+                <ul style="color: #4b5563; font-size: 0.95rem;">
+                    <li style="margin-bottom: 0.5rem"><strong>Acteur établi :</strong> KY Store, acteur basé à
+                        Montpellier, adossé à un solide réseau de distribution B2B (Centrales d'achats, Carrefour,
+                        Leclerc) et B2C.</li>
+                    <li style="margin-bottom: 0.5rem"><strong>Partenariat :</strong> Recherche de sous-traitants/OEM
+                        fiables sur le long-terme pour faire face à une scalabilité volume (Pas de one-shot).</li>
+                    <li><strong>Éthique (Croissance Verte) :</strong> Alignement majeur sur la transition écologique
+                        vietnamienne (cuirs propres, optimisation des ressources, REACH).</li>
+                </ul>
+            </div>
+            <div class="card" style="border-top-color: var(--secondary);">
+                <h4 style="font-size: 1.3rem;">Les Cibles & Spécifications (HS Codes)</h4>
+                <ul style="color: #4b5563; font-size: 0.95rem;">
+                    <li style="margin-bottom: 0.5rem"><strong>Gamme "Medium" :</strong> Très compétitive. Chaussures
+                        Bateau, Casual (HS 6403.99). Fort volume d'entrée de gamme.</li>
+                    <li style="margin-bottom: 0.5rem"><strong>Gamme "Premium" :</strong> "Quiet Luxury / Héritage
+                        Urbain". Chaussures 100% Cuir Premium (HS 6403.59) exigeant des finitions irréprochables (ex:
+                        semelles ton sur ton), Sneakers (HS 6404.11).</li>
+                    <li><strong>Maroquinerie :</strong> Sacs à dos, besaces 100% cuir premium (HS 4202.21), Ceintures
+                        (HS 4203.30).</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Section 2 : Benchmark -->
+        <h2>2. Sélection d'Usines (Calibre 2 à 4)</h2>
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr>
+                        <th>USINE</th>
+                        <th>Localisation</th>
+                        <th>Employés</th>
+                        <th>Capacité</th>
+                        <th>Taille</th>
+                        <th>Spécialité</th>
+                        <th>Marché cible</th>
+                        <th>Remarques</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>TBS Groupe</strong></td>
+                        <td>5A Xa lộ Xuyên Á, P. An Bình, Dĩ An, Binh Duong</td>
+                        <td>25 000</td>
+                        <td>21M p/an</td>
+                        <td><span class="badge" style="background-color: #ef4444;">Taille 2</span></td>
+                        <td>Chaussures, Sacs</td>
+                        <td>Top 5 Vietnam Footwear</td>
+                        <td>Export mondial massif, grandes marques</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Dong Hung Footwear</strong></td>
+                        <td>Road No. 2, Tan Dong Hiep A IP, Dĩ An, Binh Duong</td>
+                        <td>3 000 - 5 000</td>
+                        <td>10M p/an</td>
+                        <td><span class="badge" style="background-color: #f59e0b;">Taille 3</span></td>
+                        <td>Chaussures OEM</td>
+                        <td>Export</td>
+                        <td>Forte capacité mensuelle (500K/mois)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Kingmaker Group</strong></td>
+                        <td>No. 12, VSIP 03 St, Thuan Giao, Thuan An, Binh Duong</td>
+                        <td>6 000 - 7 000</td>
+                        <td>10M p/an</td>
+                        <td><span class="badge" style="background-color: #f59e0b;">Taille 3</span></td>
+                        <td>Chaussures (Haute qualité)</td>
+                        <td>Merrell, Helly Hansen</td>
+                        <td>Coté en bourse, 25 ans d'expérience</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Innolux Group</strong></td>
+                        <td>Tổ 4, Ấp 4, Xã Xuân Hòa, Xuân Lộc, Dong Nai</td>
+                        <td>1 000+</td>
+                        <td>1M p/an</td>
+                        <td><span class="badge" style="background-color: #10b981;">Taille 4</span></td>
+                        <td>Chaussures</td>
+                        <td>Export / national</td>
+                        <td>Flexible</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Sao Viet Corporation</strong></td>
+                        <td>Road No. 4, Dong An IP, Binh Hoa, Thuan An, Binh Duong</td>
+                        <td>8 000</td>
+                        <td>15M p/an</td>
+                        <td><span class="badge" style="background-color: #ef4444;">Taille 2</span></td>
+                        <td>Chaussures casual, sacs cuir</td>
+                        <td>Puma, Timberland</td>
+                        <td>Flexibilité impressionnante, cuir véritable</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Pungkook Saigon II</strong></td>
+                        <td>No. 2A, Road No. 8, Song Than 1 IP, Dĩ An, Binh Duong</td>
+                        <td>4 000</td>
+                        <td>6M p/an</td>
+                        <td><span class="badge" style="background-color: #ef4444;">Taille 2</span></td>
+                        <td>Sacs à dos, maroquinerie premium</td>
+                        <td>Coach, Michael Kors</td>
+                        <td>Ligne maroquinerie hyper structurée</td>
+                    </tr>
+                    <tr>
+                        <td><strong>O'leer Industrial VN</strong></td>
+                        <td>No. 25, DT 743 Road, Song Than 2 IP, Dĩ An, Binh Duong</td>
+                        <td>2 000</td>
+                        <td>4M p/an</td>
+                        <td><span class="badge" style="background-color: #f59e0b;">Taille 3</span></td>
+                        <td>Chaussures de ville, boots</td>
+                        <td>Export US, EU</td>
+                        <td>Bonne PME, Lean manufacturing intégré</td>
+                    </tr>
+                    <tr>
+                        <td><strong>An Thinh Shoes</strong></td>
+                        <td>No. 12, DT 743 Road, Song Than 2 IP, Dĩ An, Binh Duong</td>
+                        <td>1 000</td>
+                        <td>1.5M p/an</td>
+                        <td><span class="badge" style="background-color: #10b981;">Taille 4</span></td>
+                        <td>Mocassins, escarpins femme</td>
+                        <td>Export EU (Niche)</td>
+                        <td>Idéal pour faibles MOQ et ODM</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Section 3 : Timeline -->
+        <h2>3. Itinéraire & Stratégie Logistique (Visites Dĩ An & Binh Duong)</h2>
+        <div class="timeline">
+            <h3 style="color:var(--primary); text-align:center; margin-bottom: 2rem;">Jour 1 : Les Piliers Industriels &
+                Cuir</h3>
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <div class="time-badge">07:45</div>
+                    <h3>Départ du District 2 (Thao Dien/An Phu)</h3>
+                    <p>Départ stratégique pour esquiver les congestions matinales du pont de Saigon et l'arrivée sur Dĩ
+                        An. Prendre Pham Van Dong ou QL1K.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <div class="time-badge">08:45 - 10:15</div>
+                    <h3>Visite #1 : Dong Hung Footwear</h3>
+                    <p><strong>Lieu :</strong> Road No. 2, Tan Dong Hiep A IP, Dĩ An, Binh Duong.<br>Excellent point
+                        d'entrée. Bon équilibre OEM/Volume (Taille 3).</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <div class="time-badge">10:30 - 12:00</div>
+                    <h3>Visite #2 : TBS Groupe</h3>
+                    <p><strong>Lieu :</strong> 5A Xa lộ Xuyên Á, P. An Bình, Dĩ An, Binh Duong.<br>Découverte du monstre
+                        industriel local. Focus sur les lignes chaussures et maroquinerie (Taille 2).</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <div class="time-badge">12:00 - 13:15</div>
+                    <h3>Business Lunch & Debrief</h3>
+                    <p>Déjeuner autour de Dĩ An (Tan Dong Hiep).</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <div class="time-badge">13:30 - 15:00</div>
+                    <h3>Visite #3 : Pungkook Saigon II ou Sao Viet Corp</h3>
+                    <p><strong>Lieu :</strong> No. 2A, Road No. 8, Song Than 1 IP / Road No. 4, Dong An IP, Binh
+                        Duong.<br>Focus Maroquinerie et accessoires premiums ou chaussures casual haut volume (Taille
+                        2).</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <div class="time-badge">15:15 - 16:30</div>
+                    <h3>Visite #4 : O'leer Industrial VN</h3>
+                    <p><strong>Lieu :</strong> No. 25, DT 743 Road, Song Than 2 IP, Dĩ An, Binh Duong.<br>Analyse du
+                        compromis Qualité Cuir / Volume moyen d'une PME de Taille 3.</p>
+                </div>
+            </div>
+
+            <h3 style="color:var(--primary); text-align:center; margin: 3rem 0 2rem;">Jour 2 : Flexibilité, Haute
+                Qualité & Niche</h3>
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <div class="time-badge">08:00</div>
+                    <h3>Départ HCMC vers Binh Duong / Dong Nai</h3>
+                    <p>Trajet vers les zones industrielles un peu plus éloignées (VSIP, Xuan Loc).</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <div class="time-badge">09:00 - 10:30</div>
+                    <h3>Visite #5 : Kingmaker Group</h3>
+                    <p><strong>Lieu :</strong> No. 12, VSIP 03 St, VSIP, Thuan An, Binh Duong.<br>Observation des lignes
+                        mocassins et chaussures structurées. Process industriel haut de gamme (Taille 3).</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <div class="time-badge">11:00 - 12:30</div>
+                    <h3>Visite #6 : An Thinh Shoes</h3>
+                    <p><strong>Lieu :</strong> No. 12, DT 743 Road, Song Than 2 IP, Dĩ An, Binh Duong.<br>Clôture avec
+                        l'approche "Autour du produit", ODM et flexibilité sur petits MOQ (Taille 4).</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <div class="time-badge">14:00 - 16:00</div>
+                    <h3>Visite #7 : Innolux Group (Optionnel si temps)</h3>
+                    <p><strong>Lieu :</strong> Tổ 4, Ấp 4, Xã Xuân Hòa, Huyện Xuân Lộc, Dong Nai.<br>PME structurée
+                        orientée export. Analyse de la flexibilité d'adaptation (Taille 4).</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <div class="time-badge">16:30 - 18:00</div>
+                    <h3>Retour vers Ho Chi Minh Ville</h3>
+                    <p>Départ impératif avant le shift massif des usines pour un retour fluide.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 4 : Checklist -->
+        <h2>4. Checklist de Terrain (Inspirée du Benchmark Stratégique)</h2>
+        <div class="checklist-grid">
+            <div class="card">
+                <h4>1. Capacités & Organisation (General)</h4>
+                <p>Combien avez-vous d'employés et d'ouvriers ouvrant sur les lignes ? Quelle est votre capacité de
+                    production mensuelle réelle vis-à-vis des lignes actives ?</p>
+            </div>
+            <div class="card">
+                <h4>2. Marché & Expérience Export</h4>
+                <p>Quel est votre principal marché d'export (US, EU) ? Produisez-vous (ou avez-vous produit) pour des
+                    grandes marques internationales de mode ou de cuir ?</p>
+            </div>
+            <div class="card">
+                <h4>3. Qualité des Matériaux</h4>
+                <p>Pouvez-vous sourcer vos propres cuirs ? Travaillez-vous principalement le cuir pleine fleur, corrigé
+                    ou le synthétique ? Avez-vous une expertise sur la maroquinerie ou les mocassins ?</p>
+            </div>
+            <div class="card">
+                <h4>4. Audit Visuel (Sur le Floor)</h4>
+                <p>La ligne est-elle organisée et le flux logique ? Les pièces en bout de ligne (finition) ont-elles des
+                    défauts visibles ? L'usine est-elle propre et bien structurée ?</p>
+            </div>
+            <div class="card">
+                <h4>5. Modèle Économique (FOB & MOQ)</h4>
+                <p>Avez-vous un catalogue OEM/Private Label ? Quel est le MOQ standard par modèle/couleur et le temps de
+                    production (lead time) estimé après validation du prototype ? Quel est le prix FOB indicatif ?</p>
+            </div>
+            <div class="card">
+                <h4>6. Contact Stratégique</h4>
+                <p>Pouvez-vous me fournir la carte de l'interlocuteur principal (Nom, Poste) pour les échanges
+                    commerciaux ? Pouvons-nous communiquer par email ou Zalo ?</p>
+            </div>
+        </div>
+
+        <!-- Section 5 : Base de Données Expert -->
+        <h2>5. Base de Données : Stratégie & Approche (Expertise Sourcing)</h2>
+        <div class="checklist-grid" style="grid-template-columns: 1fr;">
+            <div class="card" style="border-top-color: var(--primary);">
+                <h4 style="font-size: 1.3rem;">Méthode d'Approche Industrielle (TBS Group, Dong Hung, etc.)</h4>
+                <ul style="color: #4b5563;">
+                    <li style="margin-bottom: 0.5rem"><strong>Positionnement :</strong> Se présenter comme un
+                        distributeur/développeur pour le marché européen (France/UE), stratégique et B2B, et non comme
+                        une "petite marque qui démarre". Parler de <em>scalable production</em> et de <em>long-term
+                            partnership</em>.</li>
+                    <li style="margin-bottom: 0.5rem"><strong>Prospection :</strong> Ne pas se contenter d'un email.
+                        Identifier 3 à 5 contacts clés sur LinkedIn (Export Manager, Sales Manager, Business
+                        Development).</li>
+                    <li style="margin-bottom: 0.5rem"><strong>Sourcing Terrain (Le plus efficace) :</strong> Se rendre
+                        directement dans les zones (ex: KCN Tân Đông Hiệp A), cibler l'usine et demander à parler au
+                        département export. L'impression en personne augmente les chances de succès.</li>
+                    <li><strong>Pitch Terrain :</strong> <em>"Hello, I am currently visiting several manufacturers in
+                            Vietnam as part of a sourcing project for the European market. We are developing a B2B
+                            distribution network focused on leather footwear and leather goods."</em></li>
+                </ul>
+            </div>
+            <div class="card" style="border-top-color: var(--secondary);">
+                <h4 style="font-size: 1.3rem;">Classification des Usines & Opportunités</h4>
+                <ul style="color: #4b5563;">
+                    <li style="margin-bottom: 0.5rem"><strong>Les Géants (FDI) :</strong> PouYuen, Tae Kwang Vina.
+                        Capacité énorme (>40k employés), mais accès verrouillé aux nouveaux entrants (MOQ gigantesques).
+                        À utiliser comme benchmark absolu.</li>
+                    <li style="margin-bottom: 0.5rem"><strong>Les Top OEM Vietnamiens / Taïwanais :</strong> TBS Group,
+                        Kingmaker, Dong Hung. <strong>Dong Hung Footwear</strong> offre un excellent compromis entre
+                        taille industrielle (3k-5k employés) et accessibilité pour un projet en forte croissance.</li>
+                    <li><strong>Flexibles et Qualitatifs :</strong> An Lac Footwear (très structuré OEM), Innolux (plus
+                        petite mais qualitative pour l'export), et Viet Nam Footwear Leather Import Export JSC (très
+                        bien pour la maroquinerie, sacs cuir).</li>
+                </ul>
+            </div>
+            <div class="card" style="border-top-color: var(--accent);">
+                <h4 style="font-size: 1.3rem;">Checklist & Stratégie de Closing</h4>
+                <ul style="color: #4b5563;">
+                    <li style="margin-bottom: 0.5rem"><strong>Ne jamais s'engager au premier RDV :</strong> Le but du
+                        rendez-vous usine est d'être identifié, d'évaluer la faisabilité, et de demander l'accès au
+                        catalogue OEM privé de l'usine.</li>
+                    <li style="margin-bottom: 0.5rem"><strong>RFQ Professionnel :</strong> Fournir un brief clair
+                        (Marché, Produits, Positionnement, Matériaux, Volumes estimés test) pour obtenir des cotations
+                        FOB sérieuses.</li>
+                    <li><strong>Scoring Terrain :</strong> Toujours noter à chaud après la visite (Capacité, Qualité,
+                        FOB estimé, Flexibilité OEM, Feeling général).</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
